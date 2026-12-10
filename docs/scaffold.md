@@ -82,7 +82,8 @@ any other way, escapes that check. The job doesn't run the image: uncomment its 
 step once the `Dockerfile` has a start command.
 
 The dev container job runs only when a change touches one of its build inputs, which
-`_DEVCONTAINER_INPUTS` in `ci/changes.py` lists. `pyproject.toml`, `package.json` and pnpm's
+`_DEVCONTAINER_INPUTS` in `ci/changes.py` lists. The `python` feature runs with `installTools: false`: its pipx-based tool install trips pipx's shared-path trust check in the feature's own image, so the container is left without the pipx-managed linters and the toolchain comes from `uv` as it does in CI. Flip it back once the feature's installer and pipx agree again.
+`pyproject.toml`, `package.json` and pnpm's
 lockfile and config are not among them; `ci/requirements.txt` is, because `post-create.sh`
 reads uv's pin from it. Scheduled and manual runs run every job, so a `pyproject.toml` or
 Node manifest change that breaks only the dev container build shows at the weekly run, not
