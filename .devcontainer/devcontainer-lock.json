@@ -36,9 +36,9 @@
       "integrity": "sha256:7e6c42fc085e576349b806254afd53d4a88f62afc70d6b03c6baaddbda04515d"
     },
     "ghcr.io/jartan-llc/enchantments/liza:1": {
-      "version": "1.4.0",
-      "resolved": "ghcr.io/jartan-llc/enchantments/liza@sha256:249d34193f1749764a6f1cb47efc871f949fb3a35634bb45bbf6297b702bdce6",
-      "integrity": "sha256:249d34193f1749764a6f1cb47efc871f949fb3a35634bb45bbf6297b702bdce6"
+      "version": "1.5.0",
+      "resolved": "ghcr.io/jartan-llc/enchantments/liza@sha256:3d025503073d54d2924141fafec6728681b9d6ca9bcebbc6cebee4e45b9bd59c",
+      "integrity": "sha256:3d025503073d54d2924141fafec6728681b9d6ca9bcebbc6cebee4e45b9bd59c"
     }
   }
 }
